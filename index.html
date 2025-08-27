@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Manager Candidate Comparison</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #333;
+        }
+        .container {
+            max-width: 1280px;
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 1rem; /* Rounded corners for all elements */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .rating-score {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #10B981; /* Green color for ratings */
+        }
+        .section-title {
+            color: #1f2937;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        .role-summary {
+            background-color: #e0f2f7; /* Light blue background for summary */
+            border-left: 5px solid #06b6d4; /* Cyan border */
+        }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .grid-cols-2 {
+                grid-template-columns: 1fr;
+            }
+            .grid-cols-4 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="container mx-auto">
+        <h1 class="text-4xl font-extrabold text-center text-gray-900 mb-8 md:mb-12 rounded-lg bg-white p-4 shadow-md">Finance Manager Candidate Comparison 📊</h1>
+
+        <!-- Role Description Section -->
+        <div class="card p-6 mb-8 role-summary">
+            <h2 class="text-2xl font-bold section-title mb-4">Role Summary: Finance Manager</h2>
+            <p class="text-gray-700 leading-relaxed">
+                The Finance Manager supports a program's strategic goals by handling daily financial tasks and developing tactics for approved plans. This role involves preparing financial reports for donors, managing overall finances in coordination with project managers, and analyzing monthly financial data from various reports. Key responsibilities include ensuring proper coding of expenses, timely invoice payments, and tracking spending rates. The manager also reviews sub-grantee financial reports, prepares quarterly results, and manages the project's forecast database. They conduct long-term financial sustainability analyses, track staff allocations across different funding sources, and participate in preparing grant proposals and budgets. Additional duties include preparing accounting forms like journal entries, supporting private funding contracts, and ensuring compliance with organizational policies. The manager may assist with internal audits, handle confidential payroll information, and mentor other finance staff. They also contribute to annual and multi-year budget planning. This is an 18-month position with flexible working hours and location, and some travel may be required.
+            </p>
+        </div>
+
+        <!-- Candidate Comparison Section -->
+        <div id="candidate-comparison" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Candidate 1: Kileshwor Malla -->
+            <div class="card p-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">Kileshwor Malla <span class="text-base font-normal">(Candidate #1)</span></h3>
+                <p class="text-gray-600 mb-2 text-sm">
+                    Kileshwor brings over 20 years of experience in international nonprofits, having worked with organizations like UNDP, WHO, and UNICEF. He has extensive multi-country financial reporting expertise, experience with USAID grant proposals, and proficiency with Workday. He also has a background in training non-finance staff.
+                </p>
+                <!-- LinkedIn Profile -->
+                <p class="text-blue-600 hover:underline mb-4 text-sm">
+                    <a href="https://www.linkedin.com/in/kileshwor-malla-7ab13515/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+                </p>
+                <div class="mb-4">
+                    <h4 class="font-semibold text-lg text-gray-800 mb-2">Overall Rating: <span class="rating-score">9.3/10</span></h4>
+                </div>
+                <div class="border-t border-gray-200 pt-4">
+                    <h4 class="font-semibold text-lg section-title mb-2">Criteria Ratings:</h4>
+                    <div class="mb-3">
+                        <p class="font-medium text-gray-700">1. Aptitude & Ability:</p>
+                        <p class="rating-score">9/10</p>
+                        <p class="text-sm text-gray-500">
+                            Extensive 20+ years of experience in international non-profits, strong multi-country financial reporting (6 currencies, 12-15 programs), USAID grant expertise, Workday proficiency, and experience training non-finance staff. He aligns well with almost all key role responsibilities.
+                        </p>
+                    </div>
+                    <div class="mb-3">
+                        <p class="font-medium text-gray-700">2. Likelihood of Remaining:</p>
+                        <p class="rating-score">9/10</p>
+                        <p class="text-sm text-gray-500">
+                            Comfortable with contract roles, immediately available, and showed flexibility on compensation. His reason for leaving his previous role (caring for an ill parent) is understandable and does not suggest a pattern of short tenure.
+                        </p>
+                    </div>
+                    <div>
+                        <p class="font-medium text-gray-700">3. Global Non-Profit/Grants Fit:</p>
+                        <p class="rating-score">10/10</p>
+                        <p class="text-sm text-gray-500">
+                            Exceptional fit due to deep international NGO experience (UNDP, WHO, UNICEF), regional operations across 5 countries, multi-currency management, and direct USAID grant proposal development. Strong experience with donor reporting and training.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Candidate 2: Nizami Ahverdiyev -->
+            <div class="card p-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">Nizami Ahverdiyev <span class="text-base font-normal">(Candidate #2)</span></h3>
+                <p class="text-gray-600 mb-2 text-sm">
+                    Nizami Ahverdiyev has 27 years of non-profit finance experience, including growing an organization's funding significantly. Currently a finance director at MedStar Health, he is proficient in Workday, has extensive donor reporting experience, and strong budgeting and forecasting skills. He emphasizes collaboration with program teams.
+                </p>
+                <!-- LinkedIn Profile -->
+                <p class="text-blue-600 hover:underline mb-4 text-sm">
+                    <a href="https://www.linkedin.com/in/nizami-ahverdiyev-746b4349/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+                </p>
+                <div class="mb-4">
+                    <h4 class="font-semibold text-lg text-gray-800 mb-2">Overall Rating: <span class="rating-score">9/10</span></h4>
+                </div>
+                <div class="border-t border-gray-200 pt-4">
+                    <h4 class="font-semibold text-lg section-title mb-2">Criteria Ratings:</h4>
+                    <div class="mb-3">
+                        <p class="font-medium text-gray-700">1. Aptitude & Ability:</p>
+                        <p class="rating-score">9.5/10</p>
+                        <p class="text-sm text-gray-500">
+                            Highly experienced (27 years) with a strong track record of growing funding, leading teams, and proficiency in Workday. Excellent budgeting, forecasting, and strategic partnership with program teams. Comprehensive donor reporting for major foundations.
+                        </p>
+                    </div>
+                    <div class="mb-3">
+                        <p class="font-medium text-gray-700">2. Likelihood of Remaining:</p>
+                        <p class="rating-score">8/10</p>
+                        <p class="text-sm text-gray-500">
+                            Views the contract as a "bridge to future opportunities," which could imply a search for a permanent role. However, this is common for 18-month contracts. Compensation aligns, and he's immediately available.
+                        </p>
+                    </div>
+                    <div>
+                        <p class="font-medium text-gray-700">3. Global Non-Profit/Grants Fit:</p>
+                        <p class="rating-score">9.5/10</p>
+                        <p class="text-sm text-gray-500">
+                            Extensive non-profit experience including significant international roles (Afghanistan, Africa portfolio). Deep expertise in donor reporting for major grants, field audits (sub-grantee review), and collaborating with program teams.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Candidate 3: Emani Clark -->
+            <div class="card p-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">Emani Clark <span class="text-base font-normal">(Candidate #3)</span></h3>
+                <p class="text-gray-600 mb-2 text-sm">
+                    Emani has 4 years of experience across tech and non-profits. Currently a contractor, she excels in preparing numerous grant budgets (e.g., $1M Pinterest grant), is proficient in various financial systems including Workday, and effectively communicates complex financial data to non-finance staff.
+                </p>
+                <!-- LinkedIn Profile -->
+                <p class="text-blue-600 hover:underline mb-4 text-sm">
+                    <a href="https://www.linkedin.com/in/emaniclark/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+                </p>
+                <div class="mb-4">
+                    <h4 class="font-semibold text-lg text-gray-800 mb-2">Overall Rating: <span class="rating-score">8/10</span></h4>
+                </div>
+                <div class="border-t border-gray-200 pt-4">
+                    <h4 class="font-semibold text-lg section-title mb-2">Criteria Ratings:</h4>
+                    <div class="mb-3">
+                        <p class="font-medium text-gray-700">1. Aptitude & Ability:</p>
+                        <p class="rating-score">7.5/10</p>
+                        <p class="text-sm text-gray-500">
+                            Strong for 4 years of experience, particularly in grant budget preparation (50-100 annually) and proficiency across multiple systems (Sage Intacct, NetSuite, Workday, Salesforce). Excellent communication with non-finance staff. Less depth in overall finance management compared to more senior candidates.
+                        </p>
+                    </div>
+                    <div class="mb-3">
+                        <p class="font-medium text-gray-700">2. Likelihood of Remaining:</p>
+                        <p class="rating-score">9/10</p>
+                        <p class="text-sm text-gray-500">
+                            Currently a contractor, comfortable with temporary roles. Her current contract ends in October, aligning perfectly with a target start date. Demonstrated commitment with flexibility for transition.
+                        </p>
+                    </div>
+                    <div>
+                        <p class="font-medium text-gray-700">3. Global Non-Profit/Grants Fit:</p>
+                        <p class="rating-score">7/10</p>
+                        <p class="text-sm text-gray-500">
+                            Good grant budgeting experience and familiarity with donation reconciliation (Salesforce). However, less extensive international/global non-profit experience compared to other candidates, which is a key aspect of the role.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Candidate 4: Melissa Graham -->
+            <div class="card p-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">Melissa Graham <span class="text-base font-normal">(Candidate #4)</span></h3>
+                <p class="text-gray-600 mb-2 text-sm">
+                    Melissa has diverse experience from for-profit FP&A to non-profits like Freedom House and NPR. She is adept at preparing financial reports for donors, managing various contract types (grants, vendor), and conducting long-term financial sustainability analyses. She's also preparing for her CPA exam.
+                </p>
+                <!-- LinkedIn Profile -->
+                <p class="text-blue-600 hover:underline mb-4 text-sm">
+                    <a href="https://www.linkedin.com/in/melissa-graham-637aa05a/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+                </p>
+                <div class="mb-4">
+                    <h4 class="font-semibold text-lg text-gray-800 mb-2">Overall Rating: <span class="rating-score">8.3/10</span></h4>
+                </div>
+                <div class="border-t border-gray-200 pt-4">
+                    <h4 class="font-semibold text-lg section-title mb-2">Criteria Ratings:</h4>
+                    <div class="mb-3">
+                        <p class="font-medium text-gray-700">1. Aptitude & Ability:</p>
+                        <p class="rating-score">8.5/10</p>
+                        <p class="text-sm text-gray-500">
+                            Solid experience in donor financial reporting, managing various contract types (including grants), and long-term financial analysis. Strong analytical approach with an emphasis on operational context. Currently preparing for CPA, demonstrating commitment to skill development.
+                        </p>
+                    </div>
+                    <div class="mb-3">
+                        <p class="font-medium text-gray-700">2. Likelihood of Remaining:</p>
+                        <p class="rating-score">8/10</p>
+                        <p class="text-sm text-gray-500">
+                            Available immediately due to layoff. Comfortable with contract work. Views office access for networking and "potential permanent opportunities" as a plus, suggesting she might be looking for something long-term post-contract. Compensation is acceptable, but lower than her usual rate.
+                        </p>
+                    </div>
+                    <div>
+                        <p class="font-medium text-gray-700">3. Global Non-Profit/Grants Fit:</p>
+                        <p class="rating-score">8.5/10</p>
+                        <p class="text-sm text-gray-500">
+                            Good experience with non-profits (Freedom House is global, DAI). Strong in grant and donor reporting, staff allocation, and capacity building with program managers. Her cross-sector experience is valuable for bringing rigor to non-profit finance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
